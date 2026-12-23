@@ -89,7 +89,7 @@ section in Settings → DankBar Layout.
 
 ## Translations
 
-English and German (`translations/de.json`). Contributions welcome.
+English, French (`translations/fr.json`) and German (`translations/de.json`). Contributions welcome.
 
 ## License
 

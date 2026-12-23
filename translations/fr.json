@@ -1,0 +1,50 @@
+{
+    "Device Batteries": {
+        "Device Batteries": "Batteries des appareils"
+    },
+    "%1: battery low": {
+        "%1: battery low": "%1 : batterie faible"
+    },
+    "%1 % left – please charge.": {
+        "%1 % left – please charge.": "Il reste %1 % – pensez à recharger."
+    },
+    "No devices with a battery level found": {
+        "No devices with a battery level found": "Aucun appareil avec un niveau de batterie trouvé"
+    },
+    "Low battery warning": {
+        "Low battery warning": "Alerte de batterie faible"
+    },
+    "Desktop notification": {
+        "Desktop notification": "Notification de bureau"
+    },
+    "Refresh interval": {
+        "Refresh interval": "Intervalle d’actualisation"
+    },
+    "30 seconds": {
+        "30 seconds": "30 secondes"
+    },
+    "1 minute": {
+        "1 minute": "1 minute"
+    },
+    "5 minutes": {
+        "5 minutes": "5 minutes"
+    },
+    "Warn once per device at or below this level; the bar turns orange, red at 10 % or less": {
+        "Warn once per device at or below this level; the bar turns orange, red at 10 % or less": "Avertir une fois par appareil lorsque la batterie atteint ce niveau ou passe en dessous ; la barre devient orange, puis rouge à 10 % ou moins"
+    },
+    "Send a desktop notification when a device runs low": {
+        "Send a desktop notification when a device runs low": "Envoyer une notification de bureau lorsque la batterie d’un appareil est faible"
+    },
+    "A Razer device is plugged in, but the OpenRazer kernel driver is not loaded – rebuild or load the openrazer driver for the running kernel.": {
+        "A Razer device is plugged in, but the OpenRazer kernel driver is not loaded – rebuild or load the openrazer driver for the running kernel.": "Un appareil Razer est branché, mais le pilote noyau OpenRazer n’est pas chargé – recompilez ou chargez le pilote openrazer pour le noyau en cours d’exécution."
+    },
+    "The OpenRazer driver is loaded, but openrazer-daemon does not answer – start it.": {
+        "The OpenRazer driver is loaded, but openrazer-daemon does not answer – start it.": "Le pilote OpenRazer est chargé, mais openrazer-daemon ne répond pas – démarrez-le."
+    },
+    "Battery level unavailable": {
+        "Battery level unavailable": "Niveau de batterie indisponible"
+    },
+    "How often Razer, headset and BlueFerry levels are read (UPower devices update live)": {
+        "How often Razer, headset and BlueFerry levels are read (UPower devices update live)": "Fréquence de lecture des niveaux Razer, casques et BlueFerry (les appareils UPower s’actualisent en direct)"
+    }
+}
