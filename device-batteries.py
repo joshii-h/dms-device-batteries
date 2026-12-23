@@ -44,6 +44,13 @@ import subprocess
 import sys
 import time
 
+# Solaar's library opens the display through GDK as soon as it is imported.
+# The GLib loop in accessory_events() would then dispatch Wayland events in
+# its own thread while GDK is still being set up in this one, which corrupts
+# memory. Nothing here needs a display.
+os.environ.pop("WAYLAND_DISPLAY", None)
+os.environ.pop("DISPLAY", None)
+
 
 BLUEFERRY = ("io.weirdware.BlueFerry", "/io/weirdware/BlueFerry", "io.weirdware.BlueFerry.Messages1")
 # blueferry-plugin-airpods and blueferry-plugin-watch: each has its own bus
